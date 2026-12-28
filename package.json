@@ -23,6 +23,7 @@
     "@mastra/memory": "1.44.0",
     "@mastra/observability": "1.25.1",
     "dotenv": "^18.0.10",
+    "mathjs": "^15.3.0",
     "zod": "^4.5.0"
   },
   "devDependencies": {
